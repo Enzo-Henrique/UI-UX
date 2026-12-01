@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Poképost: notícias, descobertas e histórias do universo Pokémon. Um portal feito por fãs, para fãs."
+    />
+    <meta name="theme-color" content="#143e32" />
+    <title>Poképost — Um universo de histórias Pokémon</title>
+    <link rel="icon" href="./favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./jornal.css" />
+    <script src="./jornal.js" defer></script>
+  </head>
+  <body>
+    <div class="site">
+      <div class="announcement">
+        <span>SEU PRÓXIMO ENCONTRO COM O UNIVERSO POKÉMON COMEÇA AQUI.</span>
+        <span class="announcement-right">
+          <span class="status-dot" aria-hidden="true"></span> Feito por fãs, para fãs
+        </span>
+      </div>
+
+      <header class="header">
+        <div class="masthead shell">
+          <a class="brand" href="#" aria-label="Poképost, página inicial">
+            <span class="pokeball" aria-hidden="true"><i></i></span>
+            <span>poké<span class="brand-light">post</span><b>.</b></span>
+          </a>
+          <span class="brand-tagline">
+            Um universo de histórias.<br />Uma comunidade de treinadores.
+          </span>
+
+          <div class="header-actions">
+            <span class="edition">EDIÇÃO BRASIL <span>PT–BR</span></span>
+            <button
+              id="search-toggle"
+              class="search-toggle"
+              type="button"
+              aria-label="Abrir busca"
+              aria-expanded="false"
+              aria-controls="search-bar"
+            >
+              <span data-icon="search"></span>
+            </button>
+            <button
+              id="menu-toggle"
+              class="mobile-menu"
+              type="button"
+              aria-label="Abrir menu de navegação"
+              aria-expanded="false"
+              aria-controls="main-nav"
+            >
+              <span data-icon="menu"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="nav-wrap">
+          <nav id="main-nav" class="nav shell" aria-label="Navegação principal">
+            <div class="nav-links">
+              <button type="button" data-category="Tudo" class="active" aria-pressed="true">
+                Início
+              </button>
+              <button type="button" data-category="Jogos" aria-pressed="false">Jogos</button>
+              <button type="button" data-category="TCG" aria-pressed="false">TCG</button>
+              <button type="button" data-category="Pokémon GO" aria-pressed="false">
+                Pokémon GO
+              </button>
+              <button type="button" data-category="Anime" aria-pressed="false">Anime</button>
+              <button type="button" data-category="Comunidade" aria-pressed="false">
+                Comunidade
+              </button>
+            </div>
+            <a
+              class="pokedex-link"
+              href="https://pokemondb.net/pokedex"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="pokeball small" aria-hidden="true"><i></i></span>
+              Explorar Pokédex
+              <span data-icon="external" data-size="14"></span>
+            </a>
+          </nav>
+        </div>
+
+        <div id="search-bar" class="search-bar shell" hidden>
+          <span data-icon="search"></span>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Busque no universo Pokémon..."
+            aria-label="Buscar notícias"
+            autocomplete="off"
+          />
+          <button id="search-close" type="button" aria-label="Fechar busca">
+            <span data-icon="close"></span>
+          </button>
+        </div>
+      </header>
+
+      <main class="shell">
+        <div class="page-intro">
+          <div>
+            <div class="eyebrow"><span aria-hidden="true"></span> O MUNDO POKÉMON NÃO PARA</div>
+            <h1>A sua próxima descoberta.</h1>
+          </div>
+          <p>Notícias, novidades e tudo que conecta<br />você ao universo Pokémon.</p>
+        </div>
+
+        <section class="featured-grid" aria-label="Notícias em destaque">
+          <article
+            class="hero"
+            data-article="1"
+            tabindex="0"
+            role="button"
+            aria-label="Ler destaque: Uma nova aventura em Lumiose City está chegando"
+          >
+            <img
+              class="hero-image"
+              src="https://s3.pokeos.com/pokeos-uploads/assets/pokemon/home/animated/718-complete.gif"
+              alt="Pikachu observa uma paisagem de Kalos com Lumiose City ao fundo"
+              decoding="async"
+            />
+            <div class="hero-top">
+              <span class="light-tag">EM DESTAQUE</span>
+              <span class="hero-counter">01 <span>/ ESPECIAL</span></span>
+            </div>
+            <div class="hero-content">
+              <span class="hero-category">JOGOS <span>•</span> POKÉMON LEGENDS: Z-A</span>
+              <h2>Um novo capítulo.<br />Novas opções de evolução inéditas!!</h2>
+              <p>
+                Lumiose City espera por você. Descubra o que vem por aí<br class="desktop-break" />
+                na próxima grande aventura Pokémon.
+              </p>
+              <div class="hero-bottom">
+                <span class="hero-meta">
+                  <span class="avatar" aria-hidden="true">P</span> Redação Poképost
+                  <span class="dot" aria-hidden="true">•</span> 5 min de leitura
+                </span>
+                <span class="hero-arrow" data-icon="arrow"></span>
+              </div>
+            </div>
+          </article>
+
+          <aside class="trending" aria-labelledby="radar-title">
+            <div class="section-top">
+              <h2 id="radar-title"><span data-icon="flame" data-size="21"></span> No radar</h2>
+              <span>VALE O CLIQUE</span>
+            </div>
+
+            <button class="trending-item" type="button" data-article="2">
+              <span class="trending-copy">
+                <span class="category-label peach">TCG</span>
+                <span class="trending-title">
+                  O próximo nível do seu deck começa com uma Megaevolução
+                </span>
+                <span class="time">
+                  <span data-icon="clock" data-size="12"></span> Há 3 horas
+                </span>
+              </span>
+              <span class="trending-art art-peach">
+                <img
+                  src="https://s3.pokeos.com/pokeos-uploads/assets/pokemon/home/animated/6-mega-x.gif"
+                  alt=""
+                  width="76"
+                  height="76"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+            </button>
+
+            <button class="trending-item" type="button" data-article="3">
+              <span class="trending-copy">
+                <span class="category-label blue">Pokémon GO</span>
+                <span class="trending-title">
+                  Pokémon GO: a aventura está mais perto do que você imagina
+                </span>
+                <span class="time">
+                  <span data-icon="clock" data-size="12"></span> Há 5 horas
+                </span>
+              </span>
+              <span class="trending-art art-blue">
+                <img
+                  src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+                  alt=""
+                  width="76"
+                  height="76"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+            </button>
+
+            <button class="trending-item" type="button" data-article="4">
+              <span class="trending-copy">
+                <span class="category-label mint">Anime</span>
+                <span class="trending-title">
+                  Pokémon Horizontes: uma nova geração de aventuras
+                </span>
+                <span class="time">
+                  <span data-icon="clock" data-size="12"></span> Há 6 horas
+                </span>
+              </span>
+              <span class="trending-art art-mint">
+                <img
+                  src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png"
+                  alt=""
+                  width="76"
+                  height="76"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+            </button>
+
+            <span class="radar-footer">
+              <span class="status-dot" aria-hidden="true"></span> Seu radar do universo Pokémon
+            </span>
+          </aside>
+        </section>
+
+        <div class="topic-strip" aria-label="Tópicos em alta">
+          <span>EXPLORE O UNIVERSO</span>
+          <div>
+            <button type="button" data-category="Jogos">
+              <span>#</span> Pokémon Legends: Z-A <span data-icon="chevron" data-size="12"></span>
+            </button>
+            <button type="button" data-category="Jogos">
+              <span>#</span> Megaevoluções <span data-icon="chevron" data-size="12"></span>
+            </button>
+            <button type="button" data-category="TCG">
+              <span>#</span> Pokémon TCG <span data-icon="chevron" data-size="12"></span>
+            </button>
+            <button type="button" data-category="Pokémon GO">
+              <span>#</span> Pokémon GO <span data-icon="chevron" data-size="12"></span>
+            </button>
+          </div>
+          <span class="strip-end">Sempre tem algo novo.</span>
+        </div>
+
+        <div class="content-grid">
+          <section id="noticias" class="latest" aria-labelledby="latest-title">
+            <div class="latest-heading">
+              <div>
+                <span class="eyebrow">ACABOU DE CHEGAR</span>
+                <h2 id="latest-title">Últimas notícias<span>.</span></h2>
+              </div>
+              <span class="updated">
+                <span class="status-dot" aria-hidden="true"></span> Seu feed de descobertas
+              </span>
+            </div>
+
+            <div class="category-tabs" role="group" aria-label="Filtrar notícias por categoria">
+              <button type="button" data-category="Tudo" class="selected" aria-pressed="true">
+                Tudo
+              </button>
+              <button type="button" data-category="Jogos" aria-pressed="false">Jogos</button>
+              <button type="button" data-category="TCG" aria-pressed="false">TCG</button>
+              <button type="button" data-category="Pokémon GO" aria-pressed="false">
+                Pokémon GO
+              </button>
+              <button type="button" data-category="Anime" aria-pressed="false">Anime</button>
+              <button type="button" data-category="Comunidade" aria-pressed="false">
+                Comunidade
+              </button>
+            </div>
+
+            <p id="search-result" class="search-result" role="status" aria-live="polite" hidden></p>
+
+            <div id="news-grid" class="news-grid"></div>
+
+            <div id="empty-state" class="empty" hidden>
+              <span data-icon="search" data-size="30"></span>
+              <h3>Nenhuma notícia por aqui.</h3>
+              <p>Tente outro termo ou explore todas as categorias.</p>
+              <button id="reset-filters" type="button">
+                Ver todas as notícias <span data-icon="arrow" data-size="16"></span>
+              </button>
+            </div>
+
+            <button id="load-more" class="load-more" type="button">
+              Mais histórias para descobrir <span data-icon="arrow" data-size="17"></span>
+            </button>
+
+            <noscript>
+              <p>Ative o JavaScript para explorar as notícias, os filtros e a busca.</p>
+            </noscript>
+          </section>
+
+          <aside class="daily-pokemon" aria-label="Pokémon do dia">
+            <div class="daily-heading">
+              <span>
+                <span class="pokeball small" aria-hidden="true"><i></i></span> POKÉMON DO DIA
+              </span>
+              <button id="daily-refresh" type="button" aria-label="Descobrir outro Pokémon">
+                <span data-icon="refresh" data-size="16"></span>
+              </button>
+            </div>
+
+            <div class="daily-art">
+              <span id="daily-id" class="daily-id">Nº 0001</span>
+              <span class="daily-circle" aria-hidden="true"></span>
+              <img
+                id="daily-image"
+                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png"
+                alt="Bulbasaur"
+                width="166"
+                height="166"
+                decoding="async"
+              />
+            </div>
+
+            <div class="daily-info" aria-live="polite">
+              <span class="eyebrow">TODO POKÉMON TEM UMA HISTÓRIA</span>
+              <h2 id="daily-name">Bulbasaur</h2>
+              <div id="daily-types" class="types">
+                <span>Planta</span>
+                <span>Veneno</span>
+              </div>
+              <p id="daily-description">Uma pequena semente. Um mundo de possibilidades.</p>
+              <a
+                id="daily-link"
+                href="https://pokemondb.net/pokedex/bulbasaur"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Conhecer este Pokémon <span data-icon="arrow" data-size="16"></span>
+              </a>
+            </div>
+            <div class="daily-bottom">Um novo encontro a cada descoberta.</div>
+          </aside>
+        </div>
+
+        <section class="community-banner" aria-labelledby="community-title">
+          <div class="community-mark" aria-hidden="true">
+            <span class="pokeball"><i></i></span>
+          </div>
+          <div>
+            <span class="eyebrow">A JORNADA É MELHOR EM COMUNIDADE</span>
+            <h2 id="community-title">Mais do que notícias. Uma paixão em comum.</h2>
+            <p>
+              Dos primeiros parceiros às novas descobertas. Tem espaço para todo treinador aqui.
+            </p>
+          </div>
+          <button type="button" data-category="Comunidade">
+            Explore a comunidade <span data-icon="arrow" data-size="18"></span>
+          </button>
+        </section>
+      </main>
+
+      <div class="shell source-download">
+        <a href="./pokepost-codigo.zip" download="pokepost-html-css-js.zip">
+          Baixar código-fonte HTML, CSS e JavaScript (.zip)
+          <span data-icon="arrow" data-size="15"></span>
+        </a>
+      </div>
+
+      <footer class="shell">
+        <a class="brand footer-brand" href="#" aria-label="Poképost, início">
+          <span class="pokeball small" aria-hidden="true"><i></i></span>
+          <span>poké<span class="brand-light">post</span><b>.</b></span>
+        </a>
+        <p>
+          Um projeto de fãs. Pokémon e seus personagens pertencem à Nintendo, Creatures e GAME
+          FREAK.<br />Portal demonstrativo · Conteúdo editorial ilustrativo, não são notícias em
+          tempo real.
+        </p>
+        <span>FEITO PARA QUEM NUNCA<br />DEIXOU DE EXPLORAR.</span>
+      </footer>
+    </div>
+
+    <dialog id="article-dialog" class="article-dialog" aria-labelledby="article-title">
+      <article class="article-modal">
+        <button
+          id="article-close"
+          class="modal-close"
+          type="button"
+          aria-label="Fechar notícia"
+          autofocus
+        >
+          <span data-icon="close"></span>
+        </button>
+        <div id="article-art" class="modal-art">
+          <img id="article-image" alt="" decoding="async" />
+        </div>
+        <div class="modal-copy">
+          <span id="article-category" class="category-label"></span>
+          <h2 id="article-title"></h2>
+          <p id="article-description" class="article-lead"></p>
+          <span class="time">Por Redação Poképost · 4 min de leitura</span>
+          <hr />
+          <p>
+            O universo Pokémon está sempre em movimento. Entre novas regiões, parceiros de jornada e
+            desafios, cada descoberta é um convite para continuar explorando.
+          </p>
+          <p id="article-body"></p>
+          <div class="article-note">
+            Este é um artigo demonstrativo do Poképost. Para informações confirmadas, consulte os
+            canais oficiais.
+          </div>
+          <a
+            class="official-link"
+            href="https://www.pokemon.com/br"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visitar o site oficial Pokémon <span data-icon="external" data-size="16"></span>
+          </a>
+        </div>
+      </article>
+    </dialog>
+  </body>
+</html>
